@@ -1209,16 +1209,6 @@
       sha256 = "5397e1e79c3052b7155deb73525761e3a97d5fcb0868d1e269efb25d7ec0c127";
     };
   };
-  "v0.11.11" = {
-    "x86_64-darwin" = {
-      url = "https://nodejs.org/dist/v0.11.11/node-v0.11.11-darwin-x64.tar.gz";
-      sha256 = "f10deff61ab2659fbcb92ebd20d90689008a4152fe1b989e2b3b49cc468f534b";
-    };
-    "x86_64-linux" = {
-      url = "https://nodejs.org/dist/v0.11.11/node-v0.11.11-linux-x64.tar.gz";
-      sha256 = "1cf91a851ecb3cb5c4dbd9c14ab59eb53b77ab0cda714b564190746fed67534c";
-    };
-  };
   "v0.11.12" = {
     "x86_64-darwin" = {
       url = "https://nodejs.org/dist/v0.11.12/node-v0.11.12-darwin-x64.tar.gz";
