@@ -513,16 +513,16 @@
   };
   "latest-v27.x" = {
     "aarch64-darwin" = {
-      url = "https://nodejs.org/dist/latest-v27.x/node-v27.0.0-alpha.0.2.0-darwin-arm64.tar.gz";
-      sha256 = "6cdb0bb6197e61d456b6161e259c5fe534c3ef516fbbb9a24eb86a59ba132e20";
+      url = "https://nodejs.org/dist/latest-v27.x/node-v27.0.0-alpha.0.3.0-darwin-arm64.tar.gz";
+      sha256 = "faf720d7f3f801ddcfe60418d6534c25fadfd8fcab8fc4b5f84e2b3908b035bc";
     };
     "aarch64-linux" = {
-      url = "https://nodejs.org/dist/latest-v27.x/node-v27.0.0-alpha.0.2.0-linux-arm64.tar.gz";
-      sha256 = "844ae340fdcd1acc8942368d2e2adf745ac86b0c21a308cc00ff7c93b130a215";
+      url = "https://nodejs.org/dist/latest-v27.x/node-v27.0.0-alpha.0.3.0-linux-arm64.tar.gz";
+      sha256 = "9c119381fe08bb8fb57d1ef2528f118f9b8fd908906297c96c9daaa33cd63c3a";
     };
     "x86_64-linux" = {
-      url = "https://nodejs.org/dist/latest-v27.x/node-v27.0.0-alpha.0.2.0-linux-x64.tar.gz";
-      sha256 = "98fbc9921291f969514c2a37a0b9b5bd84dcb84eb9a6f3303292a1ca3fbcc1ed";
+      url = "https://nodejs.org/dist/latest-v27.x/node-v27.0.0-alpha.0.3.0-linux-x64.tar.gz";
+      sha256 = "2eab1d9f93b36331df2e46ab152d04d125cc377e936a57ba6e57b55d46a7011d";
     };
   };
   "latest-v4.x" = {
@@ -9857,6 +9857,20 @@
     "x86_64-linux" = {
       url = "https://nodejs.org/dist/v27.0.0-alpha.0.2.0/node-v27.0.0-alpha.0.2.0-linux-x64.tar.gz";
       sha256 = "98fbc9921291f969514c2a37a0b9b5bd84dcb84eb9a6f3303292a1ca3fbcc1ed";
+    };
+  };
+  "v27.0.0-alpha.0.3.0" = {
+    "aarch64-darwin" = {
+      url = "https://nodejs.org/dist/v27.0.0-alpha.0.3.0/node-v27.0.0-alpha.0.3.0-darwin-arm64.tar.gz";
+      sha256 = "faf720d7f3f801ddcfe60418d6534c25fadfd8fcab8fc4b5f84e2b3908b035bc";
+    };
+    "aarch64-linux" = {
+      url = "https://nodejs.org/dist/v27.0.0-alpha.0.3.0/node-v27.0.0-alpha.0.3.0-linux-arm64.tar.gz";
+      sha256 = "9c119381fe08bb8fb57d1ef2528f118f9b8fd908906297c96c9daaa33cd63c3a";
+    };
+    "x86_64-linux" = {
+      url = "https://nodejs.org/dist/v27.0.0-alpha.0.3.0/node-v27.0.0-alpha.0.3.0-linux-x64.tar.gz";
+      sha256 = "2eab1d9f93b36331df2e46ab152d04d125cc377e936a57ba6e57b55d46a7011d";
     };
   };
   "v4.0.0" = {
