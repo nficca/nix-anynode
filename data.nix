@@ -1,20 +1,20 @@
 {
   "latest" = {
     "aarch64-darwin" = {
-      url = "https://nodejs.org/dist/latest/node-v26.15.0-darwin-arm64.tar.gz";
-      sha256 = "6de622de10ad1bd66a25d6d5d9cef09aafc9b9985a79e83dfa0d52f0c93be406";
+      url = "https://nodejs.org/dist/latest/node-v26.15.1-darwin-arm64.tar.gz";
+      sha256 = "61736b6519adcc3142aba5a7cffe0763cd750f96b58a27ea4c95f109d9fe6515";
     };
     "x86_64-darwin" = {
-      url = "https://nodejs.org/dist/latest/node-v26.15.0-darwin-x64.tar.gz";
-      sha256 = "4cb7bb2d4757f21159359588d340a77df31c6055af4948e0891de910474f7f06";
+      url = "https://nodejs.org/dist/latest/node-v26.15.1-darwin-x64.tar.gz";
+      sha256 = "e03baed9ebdf74d98987bff133984d3546458ace517fe6669c6e995ff0c61a32";
     };
     "aarch64-linux" = {
-      url = "https://nodejs.org/dist/latest/node-v26.15.0-linux-arm64.tar.gz";
-      sha256 = "7fee839b2ac4e5f1ed4cf56c2e484b317e9ca8e06b7829fa10ba465a98251e67";
+      url = "https://nodejs.org/dist/latest/node-v26.15.1-linux-arm64.tar.gz";
+      sha256 = "445cbe20f8dd106dabd470c81bcb0f7758684dac81dc2b68dffcb8af6de927b5";
     };
     "x86_64-linux" = {
-      url = "https://nodejs.org/dist/latest/node-v26.15.0-linux-x64.tar.gz";
-      sha256 = "a531f5c08156828506cb0db029ef0ed4c4411482a2961763bcb1408ff2dbc0c0";
+      url = "https://nodejs.org/dist/latest/node-v26.15.1-linux-x64.tar.gz";
+      sha256 = "1866b4e5a0116e006cdffd40c32980429760613406df18fa5e8900efd0a662cd";
     };
   };
   "latest-argon" = {
@@ -193,20 +193,20 @@
   };
   "latest-lithium" = {
     "aarch64-darwin" = {
-      url = "https://nodejs.org/dist/latest-lithium/node-v26.15.0-darwin-arm64.tar.gz";
-      sha256 = "6de622de10ad1bd66a25d6d5d9cef09aafc9b9985a79e83dfa0d52f0c93be406";
+      url = "https://nodejs.org/dist/latest-lithium/node-v26.15.1-darwin-arm64.tar.gz";
+      sha256 = "61736b6519adcc3142aba5a7cffe0763cd750f96b58a27ea4c95f109d9fe6515";
     };
     "x86_64-darwin" = {
-      url = "https://nodejs.org/dist/latest-lithium/node-v26.15.0-darwin-x64.tar.gz";
-      sha256 = "4cb7bb2d4757f21159359588d340a77df31c6055af4948e0891de910474f7f06";
+      url = "https://nodejs.org/dist/latest-lithium/node-v26.15.1-darwin-x64.tar.gz";
+      sha256 = "e03baed9ebdf74d98987bff133984d3546458ace517fe6669c6e995ff0c61a32";
     };
     "aarch64-linux" = {
-      url = "https://nodejs.org/dist/latest-lithium/node-v26.15.0-linux-arm64.tar.gz";
-      sha256 = "7fee839b2ac4e5f1ed4cf56c2e484b317e9ca8e06b7829fa10ba465a98251e67";
+      url = "https://nodejs.org/dist/latest-lithium/node-v26.15.1-linux-arm64.tar.gz";
+      sha256 = "445cbe20f8dd106dabd470c81bcb0f7758684dac81dc2b68dffcb8af6de927b5";
     };
     "x86_64-linux" = {
-      url = "https://nodejs.org/dist/latest-lithium/node-v26.15.0-linux-x64.tar.gz";
-      sha256 = "a531f5c08156828506cb0db029ef0ed4c4411482a2961763bcb1408ff2dbc0c0";
+      url = "https://nodejs.org/dist/latest-lithium/node-v26.15.1-linux-x64.tar.gz";
+      sha256 = "1866b4e5a0116e006cdffd40c32980429760613406df18fa5e8900efd0a662cd";
     };
   };
   "latest-v0.10.x" = {
@@ -495,34 +495,34 @@
   };
   "latest-v26.x" = {
     "aarch64-darwin" = {
-      url = "https://nodejs.org/dist/latest-v26.x/node-v26.15.0-darwin-arm64.tar.gz";
-      sha256 = "6de622de10ad1bd66a25d6d5d9cef09aafc9b9985a79e83dfa0d52f0c93be406";
+      url = "https://nodejs.org/dist/latest-v26.x/node-v26.15.1-darwin-arm64.tar.gz";
+      sha256 = "61736b6519adcc3142aba5a7cffe0763cd750f96b58a27ea4c95f109d9fe6515";
     };
     "x86_64-darwin" = {
-      url = "https://nodejs.org/dist/latest-v26.x/node-v26.15.0-darwin-x64.tar.gz";
-      sha256 = "4cb7bb2d4757f21159359588d340a77df31c6055af4948e0891de910474f7f06";
+      url = "https://nodejs.org/dist/latest-v26.x/node-v26.15.1-darwin-x64.tar.gz";
+      sha256 = "e03baed9ebdf74d98987bff133984d3546458ace517fe6669c6e995ff0c61a32";
     };
     "aarch64-linux" = {
-      url = "https://nodejs.org/dist/latest-v26.x/node-v26.15.0-linux-arm64.tar.gz";
-      sha256 = "7fee839b2ac4e5f1ed4cf56c2e484b317e9ca8e06b7829fa10ba465a98251e67";
+      url = "https://nodejs.org/dist/latest-v26.x/node-v26.15.1-linux-arm64.tar.gz";
+      sha256 = "445cbe20f8dd106dabd470c81bcb0f7758684dac81dc2b68dffcb8af6de927b5";
     };
     "x86_64-linux" = {
-      url = "https://nodejs.org/dist/latest-v26.x/node-v26.15.0-linux-x64.tar.gz";
-      sha256 = "a531f5c08156828506cb0db029ef0ed4c4411482a2961763bcb1408ff2dbc0c0";
+      url = "https://nodejs.org/dist/latest-v26.x/node-v26.15.1-linux-x64.tar.gz";
+      sha256 = "1866b4e5a0116e006cdffd40c32980429760613406df18fa5e8900efd0a662cd";
     };
   };
   "latest-v27.x" = {
     "aarch64-darwin" = {
-      url = "https://nodejs.org/dist/latest-v27.x/node-v27.0.0-alpha.0.3.0-darwin-arm64.tar.gz";
-      sha256 = "faf720d7f3f801ddcfe60418d6534c25fadfd8fcab8fc4b5f84e2b3908b035bc";
+      url = "https://nodejs.org/dist/latest-v27.x/node-v27.0.0-alpha.0.4.0-darwin-arm64.tar.gz";
+      sha256 = "5eb3807172b8a2e777d84e73e3329bdce854e8c3ff346bb8cfb728790c3941c1";
     };
     "aarch64-linux" = {
-      url = "https://nodejs.org/dist/latest-v27.x/node-v27.0.0-alpha.0.3.0-linux-arm64.tar.gz";
-      sha256 = "9c119381fe08bb8fb57d1ef2528f118f9b8fd908906297c96c9daaa33cd63c3a";
+      url = "https://nodejs.org/dist/latest-v27.x/node-v27.0.0-alpha.0.4.0-linux-arm64.tar.gz";
+      sha256 = "4b34ea3ab63941b3474e2185ec33e3fa6520ae95ed2920f02e01e5f6c0ae2c4c";
     };
     "x86_64-linux" = {
-      url = "https://nodejs.org/dist/latest-v27.x/node-v27.0.0-alpha.0.3.0-linux-x64.tar.gz";
-      sha256 = "2eab1d9f93b36331df2e46ab152d04d125cc377e936a57ba6e57b55d46a7011d";
+      url = "https://nodejs.org/dist/latest-v27.x/node-v27.0.0-alpha.0.4.0-linux-x64.tar.gz";
+      sha256 = "e8403e4d00eadfbf19551f846a8b72036e025a84dda32ff3e46bbd89fa36b7f8";
     };
   };
   "latest-v4.x" = {
@@ -9587,6 +9587,24 @@
       sha256 = "a531f5c08156828506cb0db029ef0ed4c4411482a2961763bcb1408ff2dbc0c0";
     };
   };
+  "v26.15.1" = {
+    "aarch64-darwin" = {
+      url = "https://nodejs.org/dist/v26.15.1/node-v26.15.1-darwin-arm64.tar.gz";
+      sha256 = "61736b6519adcc3142aba5a7cffe0763cd750f96b58a27ea4c95f109d9fe6515";
+    };
+    "x86_64-darwin" = {
+      url = "https://nodejs.org/dist/v26.15.1/node-v26.15.1-darwin-x64.tar.gz";
+      sha256 = "e03baed9ebdf74d98987bff133984d3546458ace517fe6669c6e995ff0c61a32";
+    };
+    "aarch64-linux" = {
+      url = "https://nodejs.org/dist/v26.15.1/node-v26.15.1-linux-arm64.tar.gz";
+      sha256 = "445cbe20f8dd106dabd470c81bcb0f7758684dac81dc2b68dffcb8af6de927b5";
+    };
+    "x86_64-linux" = {
+      url = "https://nodejs.org/dist/v26.15.1/node-v26.15.1-linux-x64.tar.gz";
+      sha256 = "1866b4e5a0116e006cdffd40c32980429760613406df18fa5e8900efd0a662cd";
+    };
+  };
   "v26.2.0" = {
     "aarch64-darwin" = {
       url = "https://nodejs.org/dist/v26.2.0/node-v26.2.0-darwin-arm64.tar.gz";
@@ -9871,6 +9889,20 @@
     "x86_64-linux" = {
       url = "https://nodejs.org/dist/v27.0.0-alpha.0.3.0/node-v27.0.0-alpha.0.3.0-linux-x64.tar.gz";
       sha256 = "2eab1d9f93b36331df2e46ab152d04d125cc377e936a57ba6e57b55d46a7011d";
+    };
+  };
+  "v27.0.0-alpha.0.4.0" = {
+    "aarch64-darwin" = {
+      url = "https://nodejs.org/dist/v27.0.0-alpha.0.4.0/node-v27.0.0-alpha.0.4.0-darwin-arm64.tar.gz";
+      sha256 = "5eb3807172b8a2e777d84e73e3329bdce854e8c3ff346bb8cfb728790c3941c1";
+    };
+    "aarch64-linux" = {
+      url = "https://nodejs.org/dist/v27.0.0-alpha.0.4.0/node-v27.0.0-alpha.0.4.0-linux-arm64.tar.gz";
+      sha256 = "4b34ea3ab63941b3474e2185ec33e3fa6520ae95ed2920f02e01e5f6c0ae2c4c";
+    };
+    "x86_64-linux" = {
+      url = "https://nodejs.org/dist/v27.0.0-alpha.0.4.0/node-v27.0.0-alpha.0.4.0-linux-x64.tar.gz";
+      sha256 = "e8403e4d00eadfbf19551f846a8b72036e025a84dda32ff3e46bbd89fa36b7f8";
     };
   };
   "v4.0.0" = {
